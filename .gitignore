@@ -6,3 +6,6 @@ Thumbs.db
 
 # local backups
 backups/
+
+# test screenshots
+tests/artifacts/
